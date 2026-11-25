@@ -308,7 +308,7 @@
 
 
 # Q27. Remove duplicates while preserving original order.
-# numbers = [1, 2, 3, 2, 4, 3]
+# numbers = [1,2,1]
 # unique = []
 # for i in numbers:
 #     if i not in unique:

@@ -1207,3 +1207,501 @@
 #     count=(i[0]-i[2])-1
 # print(count)
 # --
+# num1=2
+# num2=3
+# count=0
+# while num1!=0 and num2!=0:
+#     if num1>num2:
+#         num1=num1-num2
+#     else:
+#         num2=num2-num1
+#     count+=1
+# print(count)
+# password="IloveLe3tcode!"
+# checker = (
+#     len(password) >= 8
+#     and any('a' <= char <= 'z' for char in password)
+#     and any('A' <= char <= 'Z' for char in password)
+#     and any('0' <= char <= '9' for char in password)
+#     and any(char in "!@#$%^&*()-+" for char in password)
+#     and all(password[i] != password[i + 1] for i in range(len(password) - 1))
+# )
+
+# if checker:
+#     print("strong password")
+# else:
+#     print("not strong")
+
+
+# class Solution:
+#     def strongPasswordCheckerII(self, password: str) -> bool:
+#         checker=False
+#         n=len(password)
+#         count=0
+#         if n>=8:                       #8 character min
+#             print('passed')
+#         else:
+#             print('not passes')
+#         count=0
+#         for i in password:          #check lower char at least 1
+#             if 'a' <= i <= 'z':
+#                 count+=1
+#         if count>=1:
+#             print("passed")
+#         else:
+#             print('not passed')
+#         count=0
+#         for i in password:          #check upper char at least 1
+#             if 'A' <= i <= 'Z':
+#                 count+=1
+#         if count>=1:
+#             print("passed")
+#         else:
+#             print('not passed')
+#         count=0
+#         for i in password:                      #check number present or not
+#             if '0' <= i <= '9':
+#                 count += 1
+#         if count >= 1:
+#             print("passed")
+#         else:
+#             print("not passed")
+#         count=0
+#         "!@#$%^&*()-+"       #special characters atleast 1
+#         for i in password:
+#             if i in "!@#$%^&*()-+":
+#                 count += 1
+#         if count >= 1:
+#             print('passed')
+#         else:
+#             print('not passed')
+#         count=0
+#         for i in range(len(password)-1):        #adjacent character
+#             if password[i] == password[i+1]:
+#                 print('not passed')
+#                 break
+#         else:
+#             print('passed')
+# checker=False
+# n=len(password)
+# count=0
+# if n>=8:                       #8 character min
+# print('passed')
+# else:
+# print('not passes')
+#         count=0
+#         for i in password:          #check lower char at least 1
+#             if 'a' <= i <= 'z':
+#                 count+=1
+#         if count>=1:
+#             print("passed")
+#         else:
+#             print('not passed')
+#         count=0
+#         for i in password:          #check upper char at least 1
+#             if 'A' <= i <= 'Z':
+#                 count+=1
+#         if count>=1:
+#             print("passed")
+#         else:
+#             print('not passed')
+#         count=0
+#         for i in password:                      #check number present or not
+#             if '0' <= i <= '9':
+#                 count += 1
+#         if count >= 1:
+#             print("passed")
+#         else:
+#             print("not passed")
+#         count=0
+#         "!@#$%^&*()-+"       #special characters atleast 1
+#         for i in password:
+#             if i in "!@#$%^&*()-+":
+#                 count += 1
+#         if count >= 1:
+#             print('passed')
+#         else:
+#             print('not passed')
+#         count=0
+#         for i in range(len(password)-1):        #adjacent character
+#             if password[i] == password[i+1]:
+#                 print('not passed')
+#                 break
+#         else:
+#             print('passed')
+password="IloveLe3tcode!"
+# checker=0
+# count=0
+# if len(password)>=8:                       #8 character min
+#     checker+=1
+# else:
+#     pass
+
+# count=0
+# for i in password:          #check lower char at least 1
+#     if 'a' <= i <= 'z':
+#         count+=1
+# if count>=1:
+#     checker+=1
+# else:
+#     pass
+# count=0
+# for i in password:          #check upper char at least 1
+#     if 'A' <= i <= 'Z':
+#         count+=1
+# if count>=1:
+#     checker+=1
+# else:
+#     pass
+# count=0
+# for i in password:                      #check number present or not
+#     if '0' <= i <= '9':
+#         count += 1
+# if count >= 1:
+#     checker+=1
+# else:
+#     pass
+# count=0
+# "!@#$%^&*()-+"       #special characters atleast 1
+# for i in password:
+#     if i in "!@#$%^&*()-+":
+#         count += 1
+# if count >= 1:
+#     checker+=1
+# else:
+#     pass
+# count=0
+# for i in range(len(password)-1):        #adjacent character
+#     if password[i] == password[i+1]:
+#         break
+# else:
+#     checker+=1
+# if checker>=6:
+#     print('strong password')
+# else:
+#     print('not strong')
+# for i in password:          #check lower char at least 1
+#     if i.isupper():
+#         count+=1
+# if count>=1:
+#     print("passed")
+# else:
+#     print('not passed')
+# class Solution:
+#     def digitCount(self, num: str) -> bool:
+#         for i in range(len(num)):
+#             if num.count(str(i)) != int(num[i]):
+#                 return False
+#         return True
+# num='1210'
+# for i in range(len(num)):
+#     a=num.count(str(i))
+# print(a)
+# b=[]
+# n=len(a)
+# for i in range(n):
+#     if i not in b:
+#         count=0
+#     for j in range(i+1,n):
+#         if i==j:
+#             count+=1
+#     print(i , '=' , count)
+#     b.append(i)
+# nums='1210'
+# # a=[1,1,1,2,2,2,3,3,3,4,4,4,4]
+# freq={}
+# for num in nums:
+#     freq[num]=freq.get(num,0)+1
+# if nums[num] 
+
+#num[0]=1 , num[1]=2 , num[2]=1 , num[3]=0
+# class Solution:
+#     def digitCount(self, num: str) -> bool:
+#         for i in range(len(num)):
+#             if int(num[i]) != num.count(str(i)):
+#                 return False
+#         return True
+
+# nums='030'
+# for i in range(len(nums)):
+#     if int(nums[i]) != nums.count(str(i)):
+#         print('false')
+#         break
+# else:
+#     print('true')
+# nums = [1,2,2,4]
+# seen={}
+# for i in nums:
+#     if i not in seen:
+#         seen[i]=1
+#     else:
+#         dup=i
+#         for i in range(1,len(nums)+1):
+#             if i not in seen:
+#                 miss=i
+# print(dup,miss)
+        
+# class Solution:
+#     def sortEvenOdd(self, nums: list[int]) -> list[int]:
+#         even=[]
+#         odd=[]
+#         n=len(nums)
+#         for i in range(n):
+#             if i%2==0:
+#                 even.append(nums[i])
+#             else:
+#                 odd.append(nums[i])
+#         even.sort(reverse=True)
+#         odd.sort()
+#         for i in range(n):
+#             if i%2==0:
+#                 nums[i]=even.pop()
+#             else:
+#                 nums[i]=odd.pop()        
+#         return nums
+
+# nums=[4,1,2,3]
+# even=[]
+# odd=[]
+# n=len(nums)
+# for i in range(n):
+#     if i%2==0:
+#         even.append(nums[i])
+#     else:
+#         odd.append(nums[i])
+# even.sort(reverse=True)
+# odd.sort()
+# for i in range(n):
+#     if i%2==0:
+#         nums[i]=even.pop()
+#     else:
+#         nums[i]=odd.pop()
+# print(nums)
+
+# a=[1,2,2,4]     # find duplicate elements using a dictionary
+# frequency = {}
+# for i in a:
+#     if i in frequency:
+#         frequency[i] += 1
+#     else:
+#         frequency[i] = 1
+
+# duplicates = []
+# for i in frequency:
+#     if frequency[i] > 1:
+#         duplicates.append(i)
+# print(duplicates)
+# class Solution:
+#     def decodeMessage(self, key: str, message: str) -> str:
+#         alp = "abcdefghijklmnopqrstuvwxyz"
+#         decoder = {}
+
+#         answer = ""
+#         index = 0
+#         for char in key:
+#             if char != " " and char not in decoder:
+#                 decoder[char] = index
+#                 index += 1
+        
+#         for char in message:
+#             if char == " ":
+#                 answer += " "
+#             else:
+#                 answer += alp[decoder[char]]
+
+#         return answer
+# numbers=[2, 4, 2, 5, 4, 7, 5]
+# # numbers = [1, 2, 2, 3, 3, 4, 5, 5, 5]
+# visited = []
+# for i in numbers:
+#     if i not in visited:
+#         count = 0
+#         for j in numbers:
+#             if i == j:
+#                 count += 1
+#         if count==2:
+#             numbers.remove(i)
+# print(numbers)
+# n=len(a)
+# for i in range(n):
+#     count=0
+#     for j in range(i+1 , n):
+#         if i==j:
+#             count+=1
+#     print(i , '-' , count)
+
+# key = "the quick brown fox jumps over the lazy dog"
+# message = "vkbs bs t suepuv"
+# visited = ""
+# alpha='abcdefghijklmnopqrstuvwxyz'
+# answer=''
+# for i in key:
+#     if i != ' ' and i not in visited:
+#         visited+=i
+# for i in message:
+#     if i in visited:
+#         answer+=alpha[visited.index(i)]
+#     else:
+#         answer+=i
+# # print(answer)class Solution:
+#     def digitSum(self, s: str, k: int) -> str:
+        
+#         while len(s)>k:
+#             ts = []
+#             for i in range(0,len(s),k):
+#                 group = s[i:i+k]
+#                 summ = sum(int(digit) for digit in group)
+#                 ts.append(str(summ))
+#             s = "".join(ts)
+#         return s
+# s = "11111222223"
+
+#  seats.sort()
+#         students.sort()
+#         ans=0
+#         for i in range(len(seats)):
+#             ans+=abs(seats[i]-students[i])
+#         return ans
+# # k = 3
+# n=len(s)
+# while n>k:
+#             a = []
+#             for i in range(0,n,k):
+#                 pairs = s[i:i+k]
+#                 summ=
+# print(pairs)
+# def rearrangeCharacters(self, s: str, target: str) -> int:
+#         maxx = []
+#         for i in range(len(set(target))):
+#             t_count = target.count(target[i]) # count the no of occurrence of letter in target string
+#             s_count = s.count(target[i]) # count the no of occurrence of target letter in s
+#             if t_count <= s_count:
+#                 maxx.append(s_count // t_count)
+#             else:
+#                 return 0
+#         return min(maxx)
+# from collections import Counter
+# class Solution:
+#     def rearrangeCharacters(self, s: str, target: str) -> int:
+
+#         s_c = Counter(s)
+#         t_c = Counter(target) 
+
+#         c = float('inf')
+#         print(s_c, t_c)
+
+#         for t in t_c:
+#             c = min(c, s_c[t] // t_c[t])
+#         return c
+# class Solution:
+#     def rearrangeCharacters(self, s: str, target: str) -> int:
+#         a = []
+#         for i in target:
+#             a.append(s.count(i)//target.count(i))
+#         return min(a)
+# seats=[3,1,5]
+# students=[2,7,4]
+# seats.sort()
+# students.sort()
+# sum=0
+# for i in range(len(seats)):
+#     sum+=abs(seats[i]-students[i])
+# print(sum)
+
+# s = "abcba"
+# target = "abc"
+# max=[]
+# for i in target:
+#     max.append(s.count(i)//target.count(i))
+# print(min(max))
+
+# number = "133235"
+# digit = "3"
+
+# output = []
+# for i in range(len(number)):
+#     if number[i] == digit: #1,2,4
+#         output.append(number[:i]+number[i+1:]) #number[0:4]+number[4+1:]  = 13235,13235,13325
+# print(max(output))
+
+pattern = "abba"
+s = "dog cat cat dog"
+# a=len(pattern)
+# # b=len(s)
+# c=s.replace(' ' , '')
+# b=len(c)
+# if a!=c:
+#     print('false')
+# else:
+# pattern = "abab"
+# s = "dog cat cat dog"
+# a=s.split(' ')
+# dica={}
+# dicb={}
+# for i in pattern:
+#         if i in dica:
+#             dica[i]+=1
+#         else:
+#             dica[i]=1
+# for j in a:
+#         if j in dicb:
+#             dicb[j]+=1
+#         else:
+#             dicb[j]=1
+# for i in pattern:
+#     if pattern[i] in dica:
+        
+#         pass
+# for j in s:
+#     if a[i] in dicb:
+    # What should you compare here?
+# if list(dica.values()) == list(dicb.values()) and :
+#      print('true')
+# else:
+#      print('false')
+# pattern = "abab"
+# s = "dog cat cat dog"
+# a = s.split()
+# d1 = {}
+# d2 = {}
+# for i in range(len(pattern)):
+#     if pattern[i] in d1:
+#         # Check whether existing mapping matches a[i]
+#         if d1[pattern[i]] != a[i]:
+#             print("false")
+#             break
+#     else:
+#         d1[pattern[i]] = a[i]
+#     if a[i] in d2:
+#         # Check reverse mapping
+#         if d2[a[i]] != pattern[i]:
+#             print("false")
+#             break
+#     else:
+#         d2[a[i]] = pattern[i]
+# else:
+#     print("true")
+# nums = [0, 1, 2, 2, 4, 4, 1]
+# even_counts = {}
+
+# for i in nums:
+#     if i % 2 == 0:
+#         even_counts[i] = even_counts.get(i, 0) + 1
+
+# # if even_counts:
+# highest_count = max(even_counts.values())
+
+#     result = min(num for num, count in even_counts.items() if count == highest_count)
+#     print(result)
+# else:
+#     print(-1)
+# print(even_counts)
+# print(highest_count)
+# nums = [0, 1, 2, 2, 4, 4, 1]
+# even_counts = {}
+# for i in nums:
+#     if i % 2 == 0:
+#         even_counts[i] = even_counts.get(i, 0) + 1
+# if even_counts:
+#     highest_count = max(even_counts.values())
+# print(highest_count)
